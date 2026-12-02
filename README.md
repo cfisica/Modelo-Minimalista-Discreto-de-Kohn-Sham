@@ -1,5 +1,7 @@
 # Série Modelo Minimalista Discreto de Kohn Sham
-O Enigma do Potencial Efetivo, a Fúria da Energia Cinética e o Império do Hamiltoniano
+O Enigma do Potencial Efetivo, a Fúria da Energia Cinética e o Império do Hamiltoniano.
+
+Uma série didática e computacional dedicada a explorar os fundamentos conceituais e matemáticos da equação de Kohn-Sham em sistemas discretos — abordando desde a construção do potencial efetivo e da energia cinética até a resolução do Hamiltoniano.
 
 ## 📚 Apostilas Disponíveis
 
