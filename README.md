@@ -9,6 +9,7 @@ Uma série didática e computacional dedicada a explorar os fundamentos conceitu
 2. **[Capítulo 2: A Fúria da Energia Cinética](./Cap2_A_Furia_da_Energia_Cinetica.pdf)**
 3. **[Capítulo 3: O Império do Hamiltoniano](./Cap3_O_Imperio_do_Hamiltoniano.pdf)**
 4. **[Capítulo 4: A Trajetória do Núcleo em Busca do Estrelato Global](./Cap4_A_Trajetoria_do_Nucleo_em_Busca_do_Estrelato_Global.pdf)**
+5. **[Capítulo 5: A Aliança Spin-Órbita Contra a Liberdade do Spin](./Cap5_A_Alianca_Spin-Orbita_Contra_a_Liberdade_do_Spin.pdf)**
 
 ## 💻 Códigos e Simulações
 
